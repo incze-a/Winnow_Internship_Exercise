@@ -1,0 +1,24 @@
+{
+  "videos": [
+    {
+      "filename": "banana1.mp4",
+      "tags":["fruit"],
+      "duration": 5
+    },
+    {
+      "filename": "banana2.mp4",
+      "tags": ["fruit"],
+      "duration": 3
+    },
+    {
+      "filename": "cinnamonroll2.mp4",
+      "tags": ["bakery"],
+      "duration": 6
+    },
+    {
+      "filename": "raw_chicken4.mp4",
+      "tags": ["meat", "raw"],
+      "duration": 4
+    }
+  ]
+}
